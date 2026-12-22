@@ -9,6 +9,7 @@
 <a href="https://chromewebstore.google.com/detail/imeihmhhkoofnbjgogddeplgnkbkopok"><img src="https://img.shields.io/badge/Chrome_Web_Store-Developer-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store"></a>
 <a href="https://plugins.jetbrains.com/plugin/35247-api-request-copier"><img src="https://img.shields.io/badge/JetBrains-Plugins-000000?style=for-the-badge&logo=jetbrains&logoColor=white" alt="JetBrains Marketplace"></a>
 <a href="https://marketplace.visualstudio.com/items?itemName=hi-mamba.api-request-copier"><img src="https://img.shields.io/badge/VS_Code-Extensions-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code Marketplace"></a>
+<a href="https://hi-mamba.github.io/games/index.html"><img src="https://img.shields.io/badge/Play_Games-7C3AED?style=for-the-badge" alt="Cozy ASMR Games"></a>
 <img src="https://img.shields.io/badge/Privacy-No_data_collection-F97316?style=for-the-badge" alt="Privacy first">
 
 </div>
@@ -86,7 +87,13 @@
       <a href="https://hi-mamba.github.io/hi-mamba/daosi/"><img src="https://img.shields.io/badge/Download_page-Android_%7C_Windows_%7C_macOS_%7C_iOS-B83A2E" alt="Download page"></a>
       <a href="https://hi-mamba.github.io/hi-mamba/daosi/#android"><img src="https://img.shields.io/badge/Download-APK-3DDC84?logo=android&logoColor=white" alt="Download APK"></a>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <img src="assets/spacer.png" width="380" height="1" alt=""><br>
+      <b><a href="https://hi-mamba.github.io/games/index.html">🎮 Cozy ASMR Games</a></b><br>
+      <sub>Mix recipes in Element Craft Lab, match skewers in Ember Cats, or bank shots off the walls in Bubble Bay. Play in your browser on mobile or desktop.</sub><br><br>
+      <a href="https://hi-mamba.github.io/games/index.html"><img src="assets/games-qr.png" width="96" align="right" alt="Scan to play"></a>
+      <a href="https://hi-mamba.github.io/games/index.html"><img src="https://img.shields.io/badge/Play_now-7C3AED" alt="Play now"></a>
+    </td>
   </tr>
 </table>
 

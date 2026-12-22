@@ -9,6 +9,7 @@
 <a href="https://chromewebstore.google.com/detail/imeihmhhkoofnbjgogddeplgnkbkopok"><img src="https://img.shields.io/badge/Chrome_Web_Store-Developer-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome 应用商店"></a>
 <a href="https://plugins.jetbrains.com/plugin/35247-api-request-copier"><img src="https://img.shields.io/badge/JetBrains-Plugins-000000?style=for-the-badge&logo=jetbrains&logoColor=white" alt="JetBrains 插件市场"></a>
 <a href="https://marketplace.visualstudio.com/items?itemName=hi-mamba.api-request-copier"><img src="https://img.shields.io/badge/VS_Code-Extensions-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code 插件市场"></a>
+<a href="https://hi-mamba.github.io/games/index.html"><img src="https://img.shields.io/badge/在线游戏-7C3AED?style=for-the-badge" alt="益智解压游戏馆"></a>
 <img src="https://img.shields.io/badge/Privacy-No_data_collection-F97316?style=for-the-badge" alt="隐私优先">
 
 </div>
@@ -86,7 +87,13 @@
       <a href="https://hi-mamba.github.io/hi-mamba/daosi/"><img src="https://img.shields.io/badge/下载页-Android_%7C_Windows_%7C_macOS_%7C_iOS-B83A2E" alt="下载页"></a>
       <a href="https://hi-mamba.github.io/hi-mamba/daosi/#android"><img src="https://img.shields.io/badge/下载-APK-3DDC84?logo=android&logoColor=white" alt="下载 APK"></a>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <img src="assets/spacer.png" width="380" height="1" alt=""><br>
+      <b><a href="https://hi-mamba.github.io/games/index.html">🎮 益智解压游戏馆</a></b><br>
+      <sub>在《元素造物局》里试配方，在《炭火猫屋》里凑烤串，或去《泡泡海湾》挑战反弹消除。手机和电脑打开即玩。</sub><br><br>
+      <a href="https://hi-mamba.github.io/games/index.html"><img src="assets/games-qr.png" width="96" align="right" alt="扫码玩游戏"></a>
+      <a href="https://hi-mamba.github.io/games/index.html"><img src="https://img.shields.io/badge/进入游戏馆-7C3AED" alt="进入游戏馆"></a>
+    </td>
   </tr>
 </table>
 
