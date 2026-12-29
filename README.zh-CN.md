@@ -36,7 +36,7 @@
       <img src="assets/spacer.png" width="380" height="1" alt=""><br>
       <img src="assets/icons/dev-toolbox.png" width="36" align="left" alt="">
       <b>Dev Toolbox · 开发工具箱</b><br>
-      <sub>10 合 1 本地开发工具箱：JSON / JWT / cURL / 二维码……数据不上传。</sub><br><br>
+      <sub>20 合 1 纯离线开发工具箱（支持侧边栏）：JSON 格式化、JWT 解码与离线验签、cURL、无广告请求头修改……零广告不上传。</sub><br><br>
       <a href="https://chromewebstore.google.com/detail/dev-toolbox/lfgjemggkbhoolgmcikfmbdmnlikkmio"><img src="https://img.shields.io/badge/Install-Chrome_Web_Store-4285F4?logo=googlechrome&logoColor=white" alt="安装"></a>
     </td>
   </tr>
@@ -98,6 +98,23 @@
 </table>
 
 <sub>🔒 全部本地运行——不统计、不追踪，数据绝不离开你的电脑。</sub>
+
+## 🧰 重点推荐：Dev Toolbox — 20 合一纯离线 Chrome 开发工具箱（支持侧边栏）
+
+> **零广告 · 零联网 · 零追踪**｜干净替代带广告的请求头插件（如 ModHeader）与在线 JWT / JSON 网站，公司生产 Token 与接口数据绝不上传。
+
+- 🔗 **Chrome 应用商店免费安装**：[前往安装 Dev Toolbox 开发工具箱](https://chromewebstore.google.com/detail/dev-toolbox/lfgjemggkbhoolgmcikfmbdmnlikkmio)
+- ⚡ **核心差异化工作流**：
+  - **无广告请求头修改（Header Profile）**：多环境一键切换，默认全站生效，支持按域名隔离（`localhost`、`staging.example.com` 自动含子域名）。
+  - **cURL → Header → JWT / JSON 闭环**：粘贴 cURL 一键导入请求头、转 `fetch`/`axios`，并可内联一键解码 Bearer JWT 或格式化 JSON Body。
+  - **离线 JWT 解码与 Web Crypto 验签**：三段着色高亮，完整展示 `iat` / `nbf` / `exp` / `jti` / `aud`，支持 `HS/RS/PS/ES256/384/512`（PEM / JWK）离线验签，密钥仅留存当前内存，绝不落盘。
+  - **Chrome 侧边栏常驻 + `Ctrl+K` 搜索与置顶**：20 款离线工具（JSON 大屏 / Diff 对比 / 正则 / 哈希 / Cron / SQL / YAML / 二维码扫码与生成 / 时间戳等）随用随开。
+- 🔒 **如何验证零联网**：在插件弹窗右键「检查」→ Network 面板，全程 0 网络请求，所有逻辑 100% 在本地浏览器执行。
+
+<p align="center">
+  <img src="assets/dev-toolbox/screenshot-headers-zh_CN.png" width="49%" alt="Dev Toolbox 无广告请求头修改与 cURL 联动">
+  <img src="assets/dev-toolbox/screenshot-jwt-zh_CN.png" width="49%" alt="Dev Toolbox 纯离线 JWT 解码与 Web Crypto 验签">
+</p>
 
 ## 📊 GitHub 数据
 

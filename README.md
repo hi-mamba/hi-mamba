@@ -36,7 +36,7 @@
       <img src="assets/spacer.png" width="380" height="1" alt=""><br>
       <img src="assets/icons/dev-toolbox.png" width="36" align="left" alt="">
       <b>Dev Toolbox</b><br>
-      <sub>10-in-1 local developer toolbox: JSON / JWT / cURL / QR code… nothing is uploaded.</sub><br><br>
+      <sub>20-in-1 offline developer toolbox (Popup &amp; Side Panel): JSON, JWT decode &amp; verify, cURL, ad-free Header Modifier… zero ads, zero upload.</sub><br><br>
       <a href="https://chromewebstore.google.com/detail/dev-toolbox/lfgjemggkbhoolgmcikfmbdmnlikkmio"><img src="https://img.shields.io/badge/Install-Chrome_Web_Store-4285F4?logo=googlechrome&logoColor=white" alt="Install"></a>
     </td>
   </tr>
@@ -98,6 +98,23 @@
 </table>
 
 <sub>🔒 Everything runs locally — no analytics, no tracking, your data never leaves your machine.</sub>
+
+## 🧰 Featured: Dev Toolbox — 20 Offline Developer Tools for Chrome (Popup & Side Panel)
+
+> **Zero ads · Zero network requests · Zero tracking** — A clean, 100% offline alternative to ad-heavy HTTP header modifiers (like ModHeader) and online JWT / JSON sites, so production tokens never leave your browser.
+
+- 🔗 **Free on Chrome Web Store**: [Install Dev Toolbox - JSON, JWT, cURL & Header Modifier](https://chromewebstore.google.com/detail/dev-toolbox/lfgjemggkbhoolgmcikfmbdmnlikkmio)
+- ⚡ **Key Workflows**:
+  - **Ad-Free Request Header Modifier (Header Profiles)**: Switch environments in 1 click; applies to all sites by default with optional per-domain scoping (`localhost`, `staging.example.com`, subdomains included).
+  - **cURL → Header Profile → JWT / JSON Pipeline**: Paste any cURL command to import headers into the active profile, convert to `fetch`/`axios`, and decode Bearer JWTs or format JSON bodies inline.
+  - **Offline JWT Decoder & Web Crypto Verifier**: Color-coded Header/Payload/Signature, standard claims (`iat`, `nbf`, `exp`, `jti`, `aud`), and local signature verification (`HS/RS/PS/ES256/384/512` with PEM or JWK) strictly in memory.
+  - **Chrome Side Panel + `Ctrl+K` Search & Pinning**: Dock 20 offline tools (JSON Workbench, Full-Page Diff, Safe Regex, Hash/HMAC, Cron, SQL/YAML/XML, QR Generator & Image Decoder, Timestamp, etc.) beside any web page.
+- 🔒 **Verify Zero Network Calls**: Right-click the popup → **Inspect** → **Network** tab — 0 outgoing requests, 100% local execution.
+
+<p align="center">
+  <img src="assets/dev-toolbox/screenshot-headers-en.png" width="49%" alt="Dev Toolbox Ad-Free Header Modifier and cURL Pipeline">
+  <img src="assets/dev-toolbox/screenshot-jwt-en.png" width="49%" alt="Dev Toolbox Offline JWT Decoder and Web Crypto Verifier">
+</p>
 
 ## 📊 GitHub Stats
 
